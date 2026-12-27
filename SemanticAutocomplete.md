@@ -46,12 +46,12 @@ The response data is broken up into two parts: the original `query` and the list
 
 | Field | Type | Description |
 |-------|------|-------------|
-| type | String | The type or cannonical form of the suggestion. Possible returned values are: *keyword, job_title, job_level, occupation, skill, school, company, location, freetext*
+| type | String | The type or canonical form of the suggestion. Possible returned values are: *keyword, job_title, job_level, occupation, skill, school, company, location, freetext*
 | values | value[] | A json array of values associated with the type.
 
 
 ### Value
-A value object represents the surface forms associated with the type(cannonical) suggested for autocomplete. E.g., provided "e" as a query, under the `type` *job_title* you would see `names` like engineer, executive, sales executive, etc.
+A value object represents the surface forms associated with the type(canonical) suggested for autocomplete. E.g., provided "e" as a query, under the `type` *job_title* you would see `names` like engineer, executive, sales executive, etc.
 
 | Field | Type | Description |
 |-------|------|-------------|

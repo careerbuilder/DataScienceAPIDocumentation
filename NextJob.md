@@ -23,7 +23,7 @@ Salary will be provided based on the following criteria::
 You can get this salary per hour or per year.
 
 hostsite is now supported.
-"OG" or "US" are accepeted. Allowing to target a CareerBuilder hostsite.
+"OG" or "US" are accepted. Allowing to target a CareerBuilder hostsite.
 Defaulted to US if not provided.
 
 

@@ -13,7 +13,7 @@ Contents
 
 
 # Overview
-This document attempts to explain the Data Science approach to versioning our APIs and data.  This is intended as a general document and anything can be superceded by specific API documentation.  Each API has a Version section in its documentation that lists any variances with this document. In general, large changes result in a new major version and small changes result in a new minor version.
+This document attempts to explain the Data Science approach to versioning our APIs and data.  This is intended as a general document and anything can be superseded by specific API documentation.  Each API has a Version section in its documentation that lists any variances with this document. In general, large changes result in a new major version and small changes result in a new minor version.
 
 # Contract Versioning
 Our APIs contracts are versioned.  No breaking changes (field removal or renaming) will be made to either the input or the response without versioning.  Field additions are not versioned.  Ordering of fields and items within lists is unversioned and may change without warning unless noted in the API's documentation. Small changes will be given minor versions; large changes will be given major versions.  Even small changes may be breaking changes (such as renaming a field).

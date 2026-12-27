@@ -18,7 +18,7 @@ e.g.: How much does a `Customer service representative` make per `year` in `Chic
 
 The Salary service is available at `/core/salary`.
 
-OG data is now supported, you can pass hostite and country to query only on OG data.
+OG data is now supported, you can pass hostsite and country to query only on OG data.
 
 Request Structure
 -----------
@@ -32,7 +32,7 @@ Requests consist of:
 |`postal_code` | Optional | string | A postal code.|
 |`salary_period` | Yes | string | Possible values are "Year", "Hour". | 
 |`country` | Yes | string | An ISO-3166 country code.|
-|`hostsite` | Optional | string | A valid CareerBuilder hostsite.("US", "OG" are supported for now). Defaulted to US if not provided |
+|`hostsite` | Optional | string | A valid CareerBuilder hostsite ("US", "OG" are supported for now). Defaulted to US if not provided |
 
 Example cURL request with cbsa_code:
 
