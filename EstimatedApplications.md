@@ -11,7 +11,7 @@ _____________
 
 Summary
 -----------
-The Estimated Applications service returns applications numbers expected per chanel for a onet code and, optionally, a location (admin_area and locality).
+The Estimated Applications service returns application numbers expected per channel for a onet code and, optionally, a location (admin_area and locality).
 
 Applications info can be requested in either daily,weekly,monthly numbers.
 
